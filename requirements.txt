@@ -1,0 +1,2 @@
+# invoicegen uses only the Python standard library (Python 3.8+).
+# There are no external dependencies to install.
