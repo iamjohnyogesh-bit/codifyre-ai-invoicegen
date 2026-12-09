@@ -1,0 +1,19 @@
+{
+  "number": "INV-2026-013",
+  "issue_date": "2026-11-28",
+  "due_date": "2026-12-12",
+  "currency": "INR",
+  "status": "paid",
+  "issuer_name": "Codifyre AI",
+  "issuer_email": "billing@codifyre.ai",
+  "client": {
+    "name": "Medbill Solutions",
+    "email": "finance@medbill.example",
+    "address": "8 MG Road, Bengaluru 560001"
+  },
+  "items": [
+    {"description": "ERA-835 parser license (annual)", "quantity": 1, "rate": 96000}
+  ],
+  "tax_percent": 18,
+  "notes": "Paid in full via UPI on 2026-12-04. Thank you!"
+}
