@@ -1,0 +1,22 @@
+{
+  "number": "INV-2026-014",
+  "issue_date": "2026-12-09",
+  "due_date": "2026-12-24",
+  "currency": "INR",
+  "status": "sent",
+  "issuer_name": "Codifyre AI",
+  "issuer_email": "billing@codifyre.ai",
+  "client": {
+    "name": "Acme Health Pvt Ltd",
+    "email": "accounts@acmehealth.example",
+    "address": "42 Anna Salai, Chennai 600002"
+  },
+  "items": [
+    {"description": "RCM analytics dashboard - December retainer", "quantity": 1, "rate": 42000},
+    {"description": "Claim scrubber integration support (hours)", "quantity": 6, "rate": 1800},
+    {"description": "On-site training session", "quantity": 1, "rate": 7500}
+  ],
+  "discount_percent": 5,
+  "tax_percent": 18,
+  "notes": "Payment by bank transfer within 15 days. Quote invoice number in the transfer reference."
+}
